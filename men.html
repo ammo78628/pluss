@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>plusS | Men</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    * { scroll-behavior: smooth; }
+    body { font-family: 'Inter', Arial, sans-serif; background: #faf9f6; }
+    .offer { animation: scroll 18s linear infinite; white-space: nowrap; }
+    @keyframes scroll { from { transform: translateX(100%); } to { transform: translateX(-100%); } }
+    .glass { background: rgba(255, 255, 255, 0.75); backdrop-filter: blur(12px); }
+  </style>
+</head>
+
+<body class="text-black selection:bg-yellow-400 selection:text-black">
+  <div class="bg-yellow-400 h-10 overflow-hidden flex items-center">
+    <div class="offer font-semibold flex gap-20 text-sm">
+      <span>🔥 FLAT ₹200 OFF ABOVE ₹3000</span>
+      <span>FREE SHIPPING WORLDWIDE</span>
+      <span>10M+ HAPPY CUSTOMERS</span>
+      <span>SIZES UP TO 10XL</span>
+      <span>EASY 7 DAYS RETURN</span>
+    </div>
+  </div>
+
+  <header class="fixed top-10 left-0 w-full z-40">
+    <div class="max-w-7xl mx-auto px-5 mt-4">
+      <div class="glass rounded-full shadow-lg px-8 py-4 flex justify-between items-center border border-white/50">
+        <a href="index.html"><h1 class="text-3xl font-black tracking-tight">plus<span class="text-yellow-500">S</span></h1></a>
+        <nav class="hidden lg:flex gap-10 font-medium text-sm">
+          <a href="men.html" class="hover:text-yellow-500 transition cursor-pointer">Men</a>
+          <a href="women.html" class="hover:text-yellow-500 transition cursor-pointer">Women</a>
+          <a href="new.html" class="hover:text-yellow-500 transition cursor-pointer">New</a>
+          <a href="collections.html" class="hover:text-yellow-500 transition cursor-pointer">Collections</a>
+          <a href="offers.html" class="hover:text-yellow-500 transition cursor-pointer">Offers</a>
+        </nav>
+        <div class="flex items-center gap-5">
+          <div id="searchBox" class="hidden items-center bg-white rounded-full px-5 py-2 shadow-inner border border-gray-100 text-sm">
+            <input type="text" placeholder="Search products..." class="outline-none w-48 bg-transparent">
+          </div>
+          <button onclick="toggleSearch()" class="text-xl hover:scale-110 transition">🔎</button>
+          <a href="account.html"><button class="text-xl hover:scale-110 transition" title="Account">👤</button></a>
+          <button class="text-xl hover:scale-110 transition">🛒</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-6 pt-40 pb-20 lg:pt-48 lg:pb-28">
+    <section class="grid lg:grid-cols-2 gap-10 items-center mb-20">
+      <div>
+        <p class="uppercase tracking-[6px] text-sm text-yellow-500">Men's Collection</p>
+        <h1 class="text-5xl lg:text-6xl font-black mt-6 leading-tight">Bold fits for everyday style.</h1>
+        <p class="mt-6 text-gray-600 text-lg">Discover premium men’s clothing designed with comfort, confidence, and hard-wearing fashion in mind.</p>
+        <div class="flex flex-wrap gap-4 mt-10">
+          <a href="#trending" class="bg-black text-white px-8 py-4 rounded-full font-bold hover:bg-yellow-400 hover:text-black transition">Shop Trending</a>
+          <a href="#new" class="border border-black px-8 py-4 rounded-full hover:bg-black hover:text-white transition">See New</a>
+        </div>
+      </div>
+      <div class="relative overflow-hidden rounded-[2rem] shadow-2xl">
+        <img src="data:image/webp;base64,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" class="w-full h-full object-cover min-h-[420px]" alt="Men fashion" />
+      </div>
+    </section>
+
+    <section id="trending" class="grid md:grid-cols-3 gap-6 mb-20">
+      <article class="bg-white rounded-3xl shadow-xl overflow-hidden">
+        <img src="https://images.pexels.com/photos/428338/pexels-photo-428338.jpeg" class="w-full h-72 object-cover" alt="Shirts" />
+        <div class="p-8">
+          <h2 class="text-2xl font-bold">Tailored Shirt Edit</h2>
+          <p class="mt-4 text-gray-500">Soft fabrics with structured silhouettes for day-to-night style.</p>
+          <div class="mt-6 flex items-center justify-between text-lg font-bold">₹1,599 <span class="text-yellow-500">★★★★★</span></div>
+        </div>
+      </article>
+      <article class="bg-white rounded-3xl shadow-xl overflow-hidden">
+        <img src="https://images.pexels.com/photos/1707828/pexels-photo-1707828.jpeg" class="w-full h-72 object-cover" alt="Jackets" />
+        <div class="p-8">
+          <h2 class="text-2xl font-bold">Layered Outerwear</h2>
+          <p class="mt-4 text-gray-500">Minimal design with maximum comfort for every season.</p>
+          <div class="mt-6 flex items-center justify-between text-lg font-bold">₹2,299 <span class="text-yellow-500">★★★★★</span></div>
+        </div>
+      </article>
+      <article class="bg-white rounded-3xl shadow-xl overflow-hidden">
+        <img src="https://images.pexels.com/photos/1598508/pexels-photo-1598508.jpeg" class="w-full h-72 object-cover" alt="Trousers" />
+        <div class="p-8">
+          <h2 class="text-2xl font-bold">Essential Trousers</h2>
+          <p class="mt-4 text-gray-500">A polished fit made for motion and modern shape.</p>
+          <div class="mt-6 flex items-center justify-between text-lg font-bold">₹1,999 <span class="text-yellow-500">★★★★★</span></div>
+        </div>
+      </article>
+    </section>
+
+    <section id="new" class="bg-[#111] text-white rounded-[2rem] p-12">
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+        <div>
+          <h2 class="text-4xl font-black">New Arrivals for Him</h2>
+          <p class="mt-5 text-gray-300">Fresh drops from plusS with bold textures, oversized comfort, and elevated essentials.</p>
+          <div class="mt-8 space-y-4">
+            <div class="flex items-center gap-3">
+              <span class="w-3 h-3 rounded-full bg-yellow-400"></span>
+              <p>Soft premium tees in extended sizes</p>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="w-3 h-3 rounded-full bg-yellow-400"></span>
+              <p>Relaxed chinos with smart tailoring</p>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="w-3 h-3 rounded-full bg-yellow-400"></span>
+              <p>Statement jackets built for movement</p>
+            </div>
+          </div>
+        </div>
+        <div class="grid gap-6 sm:grid-cols-2">
+          <div class="rounded-[2rem] overflow-hidden shadow-2xl"><img src="https://images.unsplash.com/photo-1562158070-7d8d46ce3f4b?w=1200" class="w-full h-64 object-cover" alt="New men item" /></div>
+          <div class="rounded-[2rem] overflow-hidden shadow-2xl"><img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?w=1200" class="w-full h-64 object-cover" alt="Men style" /></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    function toggleSearch() {
+      const search = document.getElementById('searchBox');
+      search.classList.toggle('hidden');
+      search.classList.toggle('flex');
+    }
+
+    document.addEventListener('click', function (e) {
+      const search = document.getElementById('searchBox');
+      const button = e.target.closest('button');
+      if (search && !search.contains(e.target) && !button) {
+        search.classList.add('hidden');
+        search.classList.remove('flex');
+      }
+    });
+  </script>
+</body>
+</html>

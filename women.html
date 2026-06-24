@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>plusS | Women</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    * { scroll-behavior: smooth; }
+    body { font-family: 'Inter', Arial, sans-serif; background: #faf9f6; }
+    .offer { animation: scroll 18s linear infinite; white-space: nowrap; }
+    @keyframes scroll { from { transform: translateX(100%); } to { transform: translateX(-100%); } }
+    .glass { background: rgba(255, 255, 255, 0.75); backdrop-filter: blur(12px); }
+  </style>
+</head>
+
+<body class="text-black selection:bg-yellow-400 selection:text-black">
+  <div class="bg-yellow-400 h-10 overflow-hidden flex items-center">
+    <div class="offer font-semibold flex gap-20 text-sm">
+      <span>🔥 FLAT ₹200 OFF ABOVE ₹3000</span>
+      <span>FREE SHIPPING WORLDWIDE</span>
+      <span>10M+ HAPPY CUSTOMERS</span>
+      <span>SIZES UP TO 10XL</span>
+      <span>EASY 7 DAYS RETURN</span>
+    </div>
+  </div>
+
+  <header class="fixed top-10 left-0 w-full z-40">
+    <div class="max-w-7xl mx-auto px-5 mt-4">
+      <div class="glass rounded-full shadow-lg px-8 py-4 flex justify-between items-center border border-white/50">
+        <a href="index.html"><h1 class="text-3xl font-black tracking-tight">plus<span class="text-yellow-500">S</span></h1></a>
+        <nav class="hidden lg:flex gap-10 font-medium text-sm">
+          <a href="men.html" class="hover:text-yellow-500 transition cursor-pointer">Men</a>
+          <a href="women.html" class="hover:text-yellow-500 transition cursor-pointer">Women</a>
+          <a href="new.html" class="hover:text-yellow-500 transition cursor-pointer">New</a>
+          <a href="collections.html" class="hover:text-yellow-500 transition cursor-pointer">Collections</a>
+          <a href="offers.html" class="hover:text-yellow-500 transition cursor-pointer">Offers</a>
+        </nav>
+        <div class="flex items-center gap-5">
+          <div id="searchBox" class="hidden items-center bg-white rounded-full px-5 py-2 shadow-inner border border-gray-100 text-sm">
+            <input type="text" placeholder="Search products..." class="outline-none w-48 bg-transparent">
+          </div>
+          <button onclick="toggleSearch()" class="text-xl hover:scale-110 transition">🔎</button>
+          <a href="account.html"><button class="text-xl hover:scale-110 transition" title="Account">👤</button></a>
+          <button class="text-xl hover:scale-110 transition">🛒</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-6 pt-40 pb-20 lg:pt-48 lg:pb-28">
+    <section class="grid lg:grid-cols-2 gap-10 items-center mb-20">
+      <div>
+        <p class="uppercase tracking-[6px] text-sm text-yellow-500">Women’s Curated</p>
+        <h1 class="text-5xl lg:text-6xl font-black mt-6 leading-tight">Beautiful styles for every shape.</h1>
+        <p class="mt-6 text-gray-600 text-lg">Step into bold looks that celebrate comfort, confidence, and fit for all silhouettes.</p>
+        <div class="flex flex-wrap gap-4 mt-10">
+          <a href="#collections" class="bg-black text-white px-8 py-4 rounded-full font-bold hover:bg-yellow-400 hover:text-black transition">View Collections</a>
+          <a href="#best" class="border border-black px-8 py-4 rounded-full hover:bg-black hover:text-white transition">Best Sellers</a>
+        </div>
+      </div>
+      <div class="relative overflow-hidden rounded-[2rem] shadow-2xl">
+        <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=1600" class="w-full h-full object-cover min-h-[420px]" alt="Women fashion" />
+      </div>
+    </section>
+
+    <section id="best" class="grid md:grid-cols-3 gap-6 mb-20">
+      <article class="bg-white rounded-3xl shadow-xl overflow-hidden">
+        <img src="https://images.pexels.com/photos/428340/pexels-photo-428340.jpeg" class="w-full h-72 object-cover" alt="Women tops" />
+        <div class="p-8">
+          <h2 class="text-2xl font-bold">Silky Tops</h2>
+          <p class="mt-4 text-gray-500">Flowing fabrics and flattering cuts for every outfit.</p>
+          <div class="mt-6 flex items-center justify-between text-lg font-bold">₹1,399 <span class="text-yellow-500">★★★★★</span></div>
+        </div>
+      </article>
+      <article class="bg-white rounded-3xl shadow-xl overflow-hidden">
+        <img src="https://images.pexels.com/photos/936075/pexels-photo-936075.jpeg" class="w-full h-72 object-cover" alt="Dresses" />
+        <div class="p-8">
+          <h2 class="text-2xl font-bold">Statement Dresses</h2>
+          <p class="mt-4 text-gray-500">Effortless evening looks with all-day comfort.</p>
+          <div class="mt-6 flex items-center justify-between text-lg font-bold">₹1,599 <span class="text-yellow-500">★★★★★</span></div>
+        </div>
+      </article>
+      <article class="bg-white rounded-3xl shadow-xl overflow-hidden">
+        <img src="https://images.pexels.com/photos/1043474/pexels-photo-1043474.jpeg" class="w-full h-72 object-cover" alt="Accessories" />
+        <div class="p-8">
+          <h2 class="text-2xl font-bold">Flowy Bottoms</h2>
+          <p class="mt-4 text-gray-500">Chic trousers and skirts in stretch-perfect fits.</p>
+          <div class="mt-6 flex items-center justify-between text-lg font-bold">₹1,299 <span class="text-yellow-500">★★★★★</span></div>
+        </div>
+      </article>
+    </section>
+
+    <section id="collections" class="bg-white rounded-[2rem] p-12 shadow-2xl">
+      <h2 class="text-4xl font-black">Curated Collections</h2>
+      <p class="mt-4 text-gray-600">From casual wear to dress-ready pieces, explore looks built to feel premium and inclusive.</p>
+      <div class="grid gap-6 lg:grid-cols-3 mt-10">
+        <div class="rounded-[2rem] overflow-hidden shadow-lg hover:shadow-2xl transition"><img src="https://images.unsplash.com/photos/91227/pexels-photo-91227.jpeg" class="w-full h-64 object-cover" alt="Statement collection" /></div>
+        <div class="rounded-[2rem] overflow-hidden shadow-lg hover:shadow-2xl transition"><img src="https://images.unsplash.com/photos/428338/pexels-photo-428338.jpeg" class="w-full h-64 object-cover" alt="Style collection" /></div>
+        <div class="rounded-[2rem] overflow-hidden shadow-lg hover:shadow-2xl transition"><img src="https://images.unsplash.com/photos/1598505/pexels-photo-1598505.jpeg" class="w-full h-64 object-cover" alt="Everyday collection" /></div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    function toggleSearch() {
+      const search = document.getElementById('searchBox');
+      search.classList.toggle('hidden');
+      search.classList.toggle('flex');
+    }
+
+    document.addEventListener('click', function (e) {
+      const search = document.getElementById('searchBox');
+      const button = e.target.closest('button');
+      if (search && !search.contains(e.target) && !button) {
+        search.classList.add('hidden');
+        search.classList.remove('flex');
+      }
+    });
+  </script>
+</body>
+</html>

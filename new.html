@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>plusS | New Arrivals</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    * { scroll-behavior: smooth; }
+    body { font-family: 'Inter', Arial, sans-serif; background: #faf9f6; }
+    .offer { animation: scroll 18s linear infinite; white-space: nowrap; }
+    @keyframes scroll { from { transform: translateX(100%); } to { transform: translateX(-100%); } }
+    .glass { background: rgba(255, 255, 255, 0.75); backdrop-filter: blur(12px); }
+  </style>
+</head>
+
+<body class="text-black selection:bg-yellow-400 selection:text-black">
+  <div class="bg-yellow-400 h-10 overflow-hidden flex items-center">
+    <div class="offer font-semibold flex gap-20 text-sm">
+      <span>🔥 FLAT ₹200 OFF ABOVE ₹3000</span>
+      <span>FREE SHIPPING WORLDWIDE</span>
+      <span>10M+ HAPPY CUSTOMERS</span>
+      <span>SIZES UP TO 10XL</span>
+      <span>EASY 7 DAYS RETURN</span>
+    </div>
+  </div>
+
+  <header class="fixed top-10 left-0 w-full z-40">
+    <div class="max-w-7xl mx-auto px-5 mt-4">
+      <div class="glass rounded-full shadow-lg px-8 py-4 flex justify-between items-center border border-white/50">
+        <a href="index.html"><h1 class="text-3xl font-black tracking-tight">plus<span class="text-yellow-500">S</span></h1></a>
+        <nav class="hidden lg:flex gap-10 font-medium text-sm">
+          <a href="men.html" class="hover:text-yellow-500 transition cursor-pointer">Men</a>
+          <a href="women.html" class="hover:text-yellow-500 transition cursor-pointer">Women</a>
+          <a href="new.html" class="hover:text-yellow-500 transition cursor-pointer">New</a>
+          <a href="collections.html" class="hover:text-yellow-500 transition cursor-pointer">Collections</a>
+          <a href="offers.html" class="hover:text-yellow-500 transition cursor-pointer">Offers</a>
+        </nav>
+        <div class="flex items-center gap-5">
+          <div id="searchBox" class="hidden items-center bg-white rounded-full px-5 py-2 shadow-inner border border-gray-100 text-sm">
+            <input type="text" placeholder="Search products..." class="outline-none w-48 bg-transparent">
+          </div>
+          <button onclick="toggleSearch()" class="text-xl hover:scale-110 transition">🔎</button>
+          <a href="account.html"><button class="text-xl hover:scale-110 transition" title="Account">👤</button></a>
+          <button class="text-xl hover:scale-110 transition">🛒</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-6 pt-40 pb-20 lg:pt-48 lg:pb-28">
+    <section class="relative rounded-[2rem] overflow-hidden mb-20 shadow-2xl">
+      <img src="https://images.unsplash.com/photo-1520975867246-fcc92a75d255?w=1600" class="w-full h-[520px] object-cover" alt="New arrivals" />
+      <div class="absolute inset-0 bg-black/40"></div>
+      <div class="absolute inset-0 flex items-center justify-center px-6">
+        <div class="text-center text-white max-w-2xl">
+          <p class="uppercase tracking-[6px] text-sm text-yellow-400">New In</p>
+          <h1 class="text-5xl lg:text-6xl font-black mt-6">New Arrivals — Fresh, bold, inclusive.</h1>
+          <p class="mt-6 text-lg text-gray-200">Be first to shop the latest pieces just landed in the plusS wardrobe.</p>
+          <div class="mt-10 flex flex-wrap justify-center gap-4">
+            <a href="#drops" class="bg-yellow-400 text-black px-8 py-4 rounded-full font-bold hover:bg-white hover:text-black transition">Shop Drops</a>
+            <a href="#preview" class="border border-white px-8 py-4 rounded-full hover:bg-white hover:text-black transition">Preview Looks</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="drops" class="grid gap-6 lg:grid-cols-3 mb-20">
+      <article class="bg-white rounded-3xl overflow-hidden shadow-xl hover:-translate-y-2 transform transition">
+        <img src="https://images.unsplash.com/photo-1538122766050-7a8645b31f16?w=1200" class="w-full h-72 object-cover" alt="New drop 1" />
+        <div class="p-8">
+          <h2 class="text-2xl font-bold">Season Starter Set</h2>
+          <p class="mt-4 text-gray-500">Bright, bold essentials for easy styling.</p>
+          <div class="mt-6 flex items-center justify-between text-lg font-bold">₹1,699 <span class="text-yellow-500">NEW</span></div>
+        </div>
+      </article>
+      <article class="bg-white rounded-3xl overflow-hidden shadow-xl hover:-translate-y-2 transform transition">
+        <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f4b?w=1200" class="w-full h-72 object-cover" alt="New drop 2" />
+        <div class="p-8">
+          <h2 class="text-2xl font-bold">Weekend Essentials</h2>
+          <p class="mt-4 text-gray-500">Relaxed fits with premium comfort details.</p>
+          <div class="mt-6 flex items-center justify-between text-lg font-bold">₹1,499 <span class="text-yellow-500">NEW</span></div>
+        </div>
+      </article>
+      <article class="bg-white rounded-3xl overflow-hidden shadow-xl hover:-translate-y-2 transform transition">
+        <img src="https://images.unsplash.com/photo-1495121605193-b116b5b9c5d1?w=1200" class="w-full h-72 object-cover" alt="New drop 3" />
+        <div class="p-8">
+          <h2 class="text-2xl font-bold">Modern Classics</h2>
+          <p class="mt-4 text-gray-500">Must-have layers to refresh any wardrobe.</p>
+          <div class="mt-6 flex items-center justify-between text-lg font-bold">₹1,799 <span class="text-yellow-500">NEW</span></div>
+        </div>
+      </article>
+    </section>
+
+    <section id="preview" class="grid lg:grid-cols-2 gap-8 items-center bg-white rounded-[2rem] p-10 shadow-2xl">
+      <div>
+        <h2 class="text-4xl font-black">Preview the drop</h2>
+        <p class="mt-5 text-gray-600">Experience curated looks from the latest arrival set with premium fabrics and inclusive sizing.</p>
+        <ul class="mt-8 space-y-4 text-gray-700">
+          <li class="flex items-center gap-3"><span class="w-3 h-3 rounded-full bg-yellow-400"></span>Soft layering pieces in rich colors</li>
+          <li class="flex items-center gap-3"><span class="w-3 h-3 rounded-full bg-yellow-400"></span>Comfort-first knitwear and lounge-ready sets</li>
+          <li class="flex items-center gap-3"><span class="w-3 h-3 rounded-full bg-yellow-400"></span>Trending silhouettes built for every size</li>
+        </ul>
+      </div>
+      <div class="grid gap-6 sm:grid-cols-2">
+        <div class="h-64 rounded-[2rem] overflow-hidden shadow-lg"><img src="https://images.unsplash.com/photo-1520975867246-fcc92a75d255?w=900" class="w-full h-full object-cover" alt="Drop preview" /></div>
+        <div class="h-64 rounded-[2rem] overflow-hidden shadow-lg"><img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f4b?w=900" class="w-full h-full object-cover" alt="Drop preview" /></div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    function toggleSearch() {
+      const search = document.getElementById('searchBox');
+      search.classList.toggle('hidden');
+      search.classList.toggle('flex');
+    }
+
+    document.addEventListener('click', function (e) {
+      const search = document.getElementById('searchBox');
+      const button = e.target.closest('button');
+      if (search && !search.contains(e.target) && !button) {
+        search.classList.add('hidden');
+        search.classList.remove('flex');
+      }
+    });
+  </script>
+</body>
+</html>

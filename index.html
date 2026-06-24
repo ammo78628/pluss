@@ -1,0 +1,2046 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>plusS | Premium Fashion</title>
+
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+
+<link
+href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+rel="stylesheet"
+/>
+
+
+<style>
+
+
+*{
+scroll-behavior:smooth;
+}
+
+
+body{
+
+font-family:Inter,Arial,sans-serif;
+background:#faf9f6;
+
+}
+
+
+
+.offer{
+
+animation:scroll 18s linear infinite;
+white-space:nowrap;
+
+}
+
+
+@keyframes scroll{
+
+from{
+transform:translateX(100%);
+}
+
+to{
+transform:translateX(-100%);
+}
+
+}
+
+
+
+
+.category-track{
+
+display:flex;
+width:max-content;
+animation:category 25s linear infinite;
+
+}
+
+
+@keyframes category{
+
+
+from{
+transform:translateX(0);
+}
+
+
+to{
+transform:translateX(-50%);
+}
+
+
+}
+
+
+
+
+.category img{
+
+width:110px;
+height:110px;
+object-fit:cover;
+border-radius:50%;
+border:5px solid white;
+box-shadow:0 10px 30px #0002;
+
+}
+
+
+
+.product-card{
+
+transition:.4s;
+
+}
+
+
+
+.product-card:hover{
+
+transform:translateY(-12px);
+
+}
+
+
+
+
+.product-card img{
+
+transition:.5s;
+
+}
+
+
+
+.product-card:hover img{
+
+transform:scale(1.08);
+
+}
+
+
+
+
+.glass{
+
+background:rgba(255,255,255,.75);
+backdrop-filter:blur(12px);
+
+}
+
+
+
+</style>
+
+
+</head>
+
+
+<body>
+
+
+
+
+<!-- OFFER BAR -->
+
+
+<div class="bg-yellow-400 h-10 overflow-hidden flex items-center">
+
+
+<div class="offer font-semibold flex gap-20">
+
+
+<span>
+🔥 FLAT ₹200 OFF ABOVE ₹3000
+</span>
+
+
+<span>
+FREE SHIPPING WORLDWIDE
+</span>
+
+
+<span>
+10M+ HAPPY CUSTOMERS
+</span>
+
+
+<span>
+SIZES UP TO 10XL
+</span>
+
+
+<span>
+EASY 7 DAYS RETURN
+</span>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- NAVBAR -->
+
+
+<header class="fixed top-10 left-0 w-full z-40">
+
+<div class="max-w-7xl mx-auto px-5 mt-4">
+
+
+<div class="glass rounded-full shadow-lg px-8 py-4 flex justify-between items-center border border-white/50">
+
+<a href="index.html">
+<h1 class="text-3xl font-black tracking-tight">
+
+plus<span class="text-yellow-500">S</span>
+
+</h1>
+</a>
+
+
+<nav class="hidden lg:flex gap-10 font-medium text-sm">
+
+
+<a href="men.html" class="hover:text-yellow-500 transition cursor-pointer">
+Men
+</a>
+
+
+<a href="women.html" class="hover:text-yellow-500 transition cursor-pointer">
+Women
+</a>
+
+
+<a href="new.html" class="hover:text-yellow-500 transition cursor-pointer">
+New
+</a>
+
+
+<a href="collections.html" class="hover:text-yellow-500 transition cursor-pointer">
+Collections
+</a>
+
+
+<a href="offers.html" class="hover:text-yellow-500 transition cursor-pointer">
+Offers
+</a>
+
+
+</nav>
+
+
+
+
+
+<!-- SEARCH + ACCOUNT -->
+
+<div class="flex items-center gap-5">
+
+
+<!-- SEARCH -->
+
+
+<div id="searchBox"
+class="hidden items-center bg-white rounded-full px-5 py-2 shadow-inner border border-gray-100 text-sm">
+
+
+<input
+
+type="text"
+
+placeholder="Search products..."
+
+class="outline-none w-48 bg-transparent"
+
+
+>
+
+
+</div>
+
+
+
+<button
+
+onclick="toggleSearch()"
+
+class="text-2xl hover:scale-110 transition"
+
+>
+
+🔎
+
+</button>
+
+
+
+
+
+<!-- ACCOUNT -->
+
+<a href="account.html">
+<button
+
+class="text-2xl hover:text-yellow-500"
+
+title="Account"
+
+>
+
+👤
+
+</button>
+</a>
+
+
+
+
+<!-- CART -->
+
+
+<button
+
+class="text-2xl hover:text-yellow-500"
+
+>
+
+🛒
+
+</button>
+
+
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+</header>
+
+
+
+
+
+
+<!-- HERO -->
+
+
+
+<section class="relative h-screen">
+
+
+
+<img
+
+src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=1600"
+
+class="absolute w-full h-full object-cover"
+
+
+
+>
+
+
+
+<div class="absolute inset-0 bg-gradient-to-r from-black/70 via-black/30 to-transparent">
+
+
+</div>
+
+
+
+
+<div class="relative z-10 h-full flex items-center px-10 lg:px-32">
+
+
+<div class="text-white max-w-2xl">
+
+
+<p class="uppercase tracking-[5px] text-sm">
+
+Premium Fashion
+
+</p>
+
+
+
+<h1 class="text-6xl lg:text-8xl font-bold mt-6 leading-none">
+
+
+Style Has
+
+<br>
+
+No Size
+
+
+</h1>
+
+
+
+<p class="text-xl mt-8 text-gray-200">
+
+
+Luxury comfort designed for every body.
+
+</p>
+
+
+
+<div class="flex gap-5 mt-10">
+
+
+<button
+
+class="bg-yellow-400 text-black px-10 py-4 rounded-full font-bold hover:scale-105 transition"
+
+>
+
+
+SHOP NOW
+
+
+</button>
+
+
+
+<button
+
+class="border border-white px-10 py-4 rounded-full hover:bg-white hover:text-black transition"
+
+>
+
+EXPLORE
+
+
+</button>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- CATEGORY TITLE -->
+
+
+<section class="py-20 overflow-hidden">
+
+
+<h2 class="text-center text-5xl font-bold mb-14">
+
+Shop Categories
+
+</h2>
+
+
+
+<div class="category-track gap-10">
+
+
+
+<div class="category text-center mx-5">
+
+<img src="https://images.pexels.com/photos/428340/pexels-photo-428340.jpeg">
+
+<p class="mt-4 font-semibold">
+Boxers
+</p>
+
+</div>
+
+
+
+
+<div class="category text-center mx-5">
+
+<img src="https://images.pexels.com/photos/936075/pexels-photo-936075.jpeg">
+
+<p class="mt-4 font-semibold">
+Track Pants
+</p>
+
+</div>
+
+
+
+
+
+<div class="category text-center mx-5">
+
+<img src="https://images.pexels.com/photos/1043474/pexels-photo-1043474.jpeg">
+
+<p class="mt-4 font-semibold">
+Bermuda
+</p>
+
+</div>
+
+
+
+
+
+<div class="category text-center mx-5">
+
+<img src="https://images.pexels.com/photos/91227/pexels-photo-91227.jpeg">
+
+<p class="mt-4 font-semibold">
+Shirts
+</p>
+
+</div>
+
+
+
+
+
+<div class="category text-center mx-5">
+
+<img src="https://images.pexels.com/photos/428338/pexels-photo-428338.jpeg">
+
+<p class="mt-4 font-semibold">
+T-Shirts
+</p>
+
+</div>
+
+
+
+
+</div>
+
+
+</section>
+<!-- FEATURE BANNER -->
+
+
+<section class="max-w-7xl mx-auto px-5 py-16">
+
+
+<div class="relative rounded-[40px] overflow-hidden">
+
+
+<img
+
+src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=1600"
+
+class="w-full h-[550px] object-cover"
+
+>
+
+
+<div class="absolute inset-0 bg-black/40"></div>
+
+
+
+<div class="absolute inset-0 flex items-center px-10 lg:px-20">
+
+
+<div class="text-white max-w-xl">
+
+
+<h2 class="text-6xl font-bold">
+
+Premium Fits
+
+<br>
+
+Made For You
+
+</h2>
+
+
+<p class="mt-6 text-lg">
+
+Comfort meets modern fashion with sizes designed for everyone.
+
+</p>
+
+
+
+<button
+
+class="mt-8 bg-yellow-400 text-black px-10 py-4 rounded-full font-bold"
+
+>
+
+SHOP COLLECTION
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- TOP WEAR -->
+
+
+<section class="max-w-7xl mx-auto px-5 py-20">
+
+
+<div class="flex justify-between items-center mb-12">
+
+
+<h2 class="text-5xl font-bold">
+
+Top Wear
+
+</h2>
+
+
+<button class="border px-8 py-3 rounded-full">
+
+View All
+
+</button>
+
+
+</div>
+
+
+
+
+
+<div class="grid md:grid-cols-4 gap-8">
+
+
+
+
+
+<div class="product-card bg-white rounded-3xl overflow-hidden shadow-lg">
+
+
+<div class="relative overflow-hidden">
+
+
+<img
+
+src="https://images.pexels.com/photos/1043471/pexels-photo-1043471.jpeg"
+
+class="w-full h-[430px] object-cover"
+
+>
+
+
+<span class="absolute top-5 left-5 bg-black text-white px-4 py-2 rounded-full text-sm">
+
+NEW
+
+</span>
+
+
+<button class="absolute top-5 right-5 bg-white rounded-full w-10 h-10">
+
+♡
+
+
+</button>
+
+
+</div>
+
+
+
+<div class="p-6">
+
+
+<h3 class="text-xl font-bold">
+
+Premium Shirt
+
+</h3>
+
+
+<p class="text-gray-500 mt-2">
+
+Soft Cotton Fabric
+
+</p>
+
+
+<div class="flex justify-between mt-4">
+
+
+<span class="text-xl font-bold">
+
+₹1499
+
+</span>
+
+
+<span class="text-yellow-500">
+
+★★★★★
+
+</span>
+
+
+</div>
+
+
+
+<button
+
+class="mt-5 w-full bg-black text-white py-3 rounded-full hover:bg-yellow-400 hover:text-black transition"
+
+>
+
+Add To Cart
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="product-card bg-white rounded-3xl overflow-hidden shadow-lg">
+
+
+<div class="relative overflow-hidden">
+
+
+<img
+
+src="https://images.pexels.com/photos/1707828/pexels-photo-1707828.jpeg"
+
+class="w-full h-[430px] object-cover"
+
+>
+
+
+<span class="absolute top-5 left-5 bg-red-500 text-white px-4 py-2 rounded-full text-sm">
+
+SALE
+
+</span>
+
+
+</div>
+
+
+<div class="p-6">
+
+
+<h3 class="text-xl font-bold">
+
+Classic Casual
+
+</h3>
+
+
+<p class="text-gray-500 mt-2">
+
+Everyday Comfort
+
+</p>
+
+
+<div class="flex justify-between mt-4">
+
+
+<span class="font-bold text-xl">
+
+₹1399
+
+</span>
+
+
+<span class="text-yellow-500">
+
+★★★★★
+
+</span>
+
+
+</div>
+
+
+<button
+
+class="mt-5 w-full bg-black text-white py-3 rounded-full"
+
+>
+
+Add To Cart
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="product-card bg-white rounded-3xl overflow-hidden shadow-lg">
+
+
+<img
+
+src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg"
+
+class="w-full h-[430px] object-cover"
+
+>
+
+
+
+<div class="p-6">
+
+
+<h3 class="text-xl font-bold">
+
+Urban Shirt
+
+</h3>
+
+
+<p class="text-gray-500">
+
+Premium Look
+
+</p>
+
+
+
+<div class="flex justify-between mt-4">
+
+
+<b>
+
+₹1599
+
+</b>
+
+
+<span class="text-yellow-500">
+
+★★★★★
+
+</span>
+
+
+</div>
+
+
+<button
+
+class="mt-5 w-full bg-black text-white py-3 rounded-full"
+
+>
+
+Add To Cart
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="product-card bg-white rounded-3xl overflow-hidden shadow-lg">
+
+
+<img
+
+src="https://images.pexels.com/photos/428340/pexels-photo-428340.jpeg"
+
+class="w-full h-[430px] object-cover"
+
+>
+
+
+<div class="p-6">
+
+
+<h3 class="text-xl font-bold">
+
+Daily Wear
+
+</h3>
+
+
+<p class="text-gray-500">
+
+Relaxed Fit
+
+</p>
+
+
+<div class="flex justify-between mt-4">
+
+
+<b>
+
+₹1299
+
+</b>
+
+
+<span class="text-yellow-500">
+
+★★★★★
+
+</span>
+
+
+</div>
+
+
+
+<button
+
+class="mt-5 w-full bg-black text-white py-3 rounded-full"
+
+>
+
+Add To Cart
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- BIG SALE SECTION -->
+
+
+<section class="relative my-20">
+
+
+<img
+
+src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=1600"
+
+class="w-full h-[600px] object-cover"
+
+>
+
+
+<div class="absolute inset-0 bg-black/50 flex items-center justify-center">
+
+
+<div class="text-white text-center">
+
+
+<h2 class="text-7xl font-bold">
+
+BIG STYLE SALE
+
+</h2>
+
+
+<p class="text-2xl mt-5">
+
+Up to 50% OFF
+
+</p>
+
+
+<button
+
+class="mt-8 bg-yellow-400 text-black px-12 py-4 rounded-full font-bold"
+
+>
+
+SHOP SALE
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+<!-- BOTTOM WEAR -->
+
+
+<section class="max-w-7xl mx-auto px-5 py-20">
+
+
+<div class="flex justify-between items-center mb-12">
+
+
+<h2 class="text-5xl font-bold">
+Bottom Wear
+</h2>
+
+
+<button class="border px-8 py-3 rounded-full">
+View All
+</button>
+
+
+</div>
+
+
+
+
+<div class="grid md:grid-cols-4 gap-8">
+
+
+
+<div class="product-card bg-white rounded-3xl overflow-hidden shadow-xl">
+
+
+<img
+src="https://images.pexels.com/photos/1598508/pexels-photo-1598508.jpeg"
+class="w-full h-[430px] object-cover"
+>
+
+
+<div class="p-6">
+
+<h3 class="text-xl font-bold">
+Premium Trouser
+</h3>
+
+<p class="text-gray-500">
+Slim Comfort Fit
+</p>
+
+
+<div class="flex justify-between mt-4">
+
+<b>
+₹2299
+</b>
+
+<span class="text-yellow-500">
+★★★★★
+</span>
+
+</div>
+
+
+<button class="mt-5 w-full bg-black text-white rounded-full py-3">
+
+Add To Cart
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<div class="product-card bg-white rounded-3xl overflow-hidden shadow-xl">
+
+
+<img
+src="https://images.pexels.com/photos/1300550/pexels-photo-1300550.jpeg"
+class="w-full h-[430px] object-cover"
+>
+
+
+<div class="p-6">
+
+<h3 class="text-xl font-bold">
+Formal Pant
+</h3>
+
+
+<p class="text-gray-500">
+Office Collection
+</p>
+
+
+<div class="flex justify-between mt-4">
+
+<b>
+₹1999
+</b>
+
+<span class="text-yellow-500">
+★★★★★
+</span>
+
+</div>
+
+
+<button class="mt-5 w-full bg-black text-white rounded-full py-3">
+
+Add To Cart
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="product-card bg-white rounded-3xl overflow-hidden shadow-xl">
+
+
+<img
+src="https://images.pexels.com/photos/1598507/pexels-photo-1598507.jpeg"
+class="w-full h-[430px] object-cover"
+>
+
+
+<div class="p-6">
+
+
+<h3 class="text-xl font-bold">
+Casual Pants
+</h3>
+
+
+<p class="text-gray-500">
+Weekend Style
+</p>
+
+
+
+<div class="flex justify-between mt-4">
+
+
+<b>
+₹1799
+</b>
+
+
+<span class="text-yellow-500">
+★★★★★
+</span>
+
+
+</div>
+
+
+
+<button class="mt-5 w-full bg-black text-white rounded-full py-3">
+
+Add To Cart
+
+</button>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="product-card bg-white rounded-3xl overflow-hidden shadow-xl">
+
+
+<img
+src="https://images.pexels.com/photos/428339/pexels-photo-428339.jpeg"
+class="w-full h-[430px] object-cover"
+>
+
+
+<div class="p-6">
+
+
+<h3 class="text-xl font-bold">
+
+Joggers
+
+</h3>
+
+
+<p class="text-gray-500">
+
+Daily Comfort
+
+</p>
+
+
+
+<div class="flex justify-between mt-4">
+
+
+<b>
+₹1599
+</b>
+
+
+<span class="text-yellow-500">
+★★★★★
+</span>
+
+
+</div>
+
+
+
+<button class="mt-5 w-full bg-black text-white rounded-full py-3">
+
+Add To Cart
+
+</button>
+
+
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- EVERYDAY BASICS -->
+
+
+<section class="bg-[#111] py-20 text-white">
+
+
+<h2 class="text-5xl text-center font-bold mb-14">
+
+Everyday Essentials
+
+</h2>
+
+
+
+<div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-6 px-5">
+
+
+<div class="relative group overflow-hidden rounded-3xl">
+
+
+<img
+
+src="https://images.pexels.com/photos/428338/pexels-photo-428338.jpeg"
+
+class="h-[400px] w-full object-cover group-hover:scale-110 transition duration-700"
+
+>
+
+
+<div class="absolute bottom-0 p-6">
+
+<h3 class="text-2xl font-bold">
+
+T-Shirts
+
+</h3>
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<div class="relative group overflow-hidden rounded-3xl">
+
+
+<img
+
+src="https://images.pexels.com/photos/91227/pexels-photo-91227.jpeg"
+
+class="h-[400px] w-full object-cover group-hover:scale-110 transition duration-700"
+
+>
+
+
+<div class="absolute bottom-0 p-6">
+
+<h3 class="text-2xl font-bold">
+
+Shirts
+
+</h3>
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="relative group overflow-hidden rounded-3xl">
+
+
+<img
+
+src="https://images.pexels.com/photos/1043474/pexels-photo-1043474.jpeg"
+
+class="h-[400px] w-full object-cover group-hover:scale-110 transition duration-700"
+
+>
+
+
+<div class="absolute bottom-0 p-6">
+
+<h3 class="text-2xl font-bold">
+
+Bermuda
+
+</h3>
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="relative group overflow-hidden rounded-3xl">
+
+
+<img
+
+src="https://images.pexels.com/photos/1598505/pexels-photo-1598505.jpeg"
+
+class="h-[400px] w-full object-cover group-hover:scale-110 transition duration-700"
+
+>
+
+
+<div class="absolute bottom-0 p-6">
+
+<h3 class="text-2xl font-bold">
+
+Denim
+
+</h3>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- STATS -->
+
+
+<section class="py-20">
+
+
+<div class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-10 text-center">
+
+
+<div>
+
+<h2 class="text-6xl font-black">
+10M+
+</h2>
+
+<p class="text-gray-500 mt-3">
+Happy Customers
+</p>
+
+</div>
+
+
+
+<div>
+
+<h2 class="text-6xl font-black">
+10XL
+</h2>
+
+<p class="text-gray-500 mt-3">
+Size Range
+</p>
+
+</div>
+
+
+
+<div>
+
+<h2 class="text-6xl font-black">
+15+
+</h2>
+
+<p class="text-gray-500 mt-3">
+Categories
+</p>
+
+</div>
+
+
+
+<div>
+
+<h2 class="text-6xl font-black">
+7
+</h2>
+
+<p class="text-gray-500 mt-3">
+Days Return
+</p>
+
+</div>
+
+
+</div>
+
+
+</section>
+<!-- CUSTOMER REVIEWS -->
+
+
+<section class="max-w-7xl mx-auto px-5 py-20">
+
+
+<h2 class="text-5xl font-bold text-center mb-14">
+
+Loved By Millions
+
+</h2>
+
+
+
+<div class="grid md:grid-cols-3 gap-8">
+
+
+
+<div class="bg-white rounded-3xl shadow-xl p-8">
+
+
+<div class="text-yellow-400 text-2xl">
+
+★★★★★
+
+</div>
+
+
+<p class="mt-5 text-gray-600">
+
+"Best fitting clothes I have purchased. The fabric quality feels premium."
+
+</p>
+
+
+<div class="flex items-center gap-4 mt-8">
+
+
+<img
+
+src="https://images.pexels.com/photos/614810/pexels-photo-614810.jpeg"
+
+class="w-14 h-14 rounded-full object-cover"
+
+>
+
+
+<div>
+
+<h4 class="font-bold">
+
+Rahul
+
+</h4>
+
+
+<p class="text-sm text-gray-500">
+
+Verified Buyer
+
+</p>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="bg-white rounded-3xl shadow-xl p-8">
+
+
+<div class="text-yellow-400 text-2xl">
+
+★★★★★
+
+</div>
+
+
+<p class="mt-5 text-gray-600">
+
+"Finally a brand that understands plus size fashion."
+
+</p>
+
+
+<div class="flex items-center gap-4 mt-8">
+
+
+<img
+
+src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg"
+
+class="w-14 h-14 rounded-full object-cover"
+
+>
+
+
+<div>
+
+<h4 class="font-bold">
+
+Priya
+
+</h4>
+
+
+<p class="text-sm text-gray-500">
+
+Verified Buyer
+
+</p>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="bg-white rounded-3xl shadow-xl p-8">
+
+
+<div class="text-yellow-400 text-2xl">
+
+★★★★★
+
+</div>
+
+
+<p class="mt-5 text-gray-600">
+
+"Fast delivery and amazing collection."
+
+</p>
+
+
+<div class="flex items-center gap-4 mt-8">
+
+
+<img
+
+src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg"
+
+class="w-14 h-14 rounded-full object-cover"
+
+>
+
+
+<div>
+
+<h4 class="font-bold">
+
+Amit
+
+</h4>
+
+
+<p class="text-sm text-gray-500">
+
+Verified Buyer
+
+</p>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- INSTAGRAM GRID -->
+
+
+<section class="py-20 bg-gray-100">
+
+
+<h2 class="text-5xl font-bold text-center mb-12">
+
+Follow Our Style
+
+</h2>
+
+
+
+<div class="grid grid-cols-2 md:grid-cols-6 gap-3 px-5">
+
+
+<img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600"
+class="h-64 w-full object-cover rounded-xl">
+
+
+<img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=600"
+class="h-64 w-full object-cover rounded-xl">
+
+
+<img src="https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?w=600"
+class="h-64 w-full object-cover rounded-xl">
+
+
+<img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=600"
+class="h-64 w-full object-cover rounded-xl">
+
+
+<img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600"
+class="h-64 w-full object-cover rounded-xl">
+
+
+<img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600"
+class="h-64 w-full object-cover rounded-xl">
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- NEWSLETTER -->
+
+
+<section class="py-20">
+
+
+<div class="max-w-5xl mx-auto bg-black rounded-[40px] text-white p-12 text-center">
+
+
+<h2 class="text-5xl font-bold">
+
+Get Exclusive Offers
+
+</h2>
+
+
+<p class="mt-5 text-gray-300">
+
+Join our fashion community and get updates.
+
+</p>
+
+
+
+<div class="mt-8 flex flex-col md:flex-row justify-center">
+
+
+<input
+
+placeholder="Enter your email"
+
+class="px-6 py-4 rounded-full text-black md:w-96"
+
+>
+
+
+<button
+
+class="bg-yellow-400 text-black px-10 py-4 rounded-full mt-4 md:mt-0 md:ml-3 font-bold"
+
+>
+
+SUBSCRIBE
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- FOOTER -->
+
+
+<footer class="bg-black text-white py-16">
+
+
+<div class="max-w-7xl mx-auto px-5">
+
+
+<div class="grid md:grid-cols-4 gap-10">
+
+
+<div>
+
+
+<h2 class="text-5xl font-black">
+
+plus<span class="text-yellow-400">S</span>
+
+</h2>
+
+
+<p class="text-gray-400 mt-5">
+
+Premium fashion made for confidence.
+
+</p>
+
+
+</div>
+
+
+
+
+
+<div>
+
+
+<h3 class="text-xl font-bold mb-5">
+
+Shop
+
+</h3>
+
+
+<p>Men</p>
+
+<p>Women</p>
+
+<p>New Arrivals</p>
+
+<p>Collections</p>
+
+
+</div>
+
+
+
+
+
+
+<div>
+
+
+<h3 class="text-xl font-bold mb-5">
+
+Support
+
+</h3>
+
+
+<p>Contact</p>
+
+<p>Returns</p>
+
+<p>Shipping</p>
+
+<p>Privacy</p>
+
+
+</div>
+
+
+
+
+
+
+<div>
+
+
+<h3 class="text-xl font-bold mb-5">
+
+Download App
+
+</h3>
+
+
+<button class="bg-white text-black px-6 py-3 rounded-full">
+
+Google Play
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+<div class="border-t border-gray-700 mt-12 pt-8 text-center text-gray-400">
+
+
+© 2026 plusS. All Rights Reserved.
+
+
+</div>
+
+
+</div>
+
+
+</footer>
+
+
+
+
+
+
+
+
+<!-- SWIPER SCRIPT -->
+
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+
+
+<script>
+
+
+new Swiper(".hero",{
+
+loop:true,
+
+autoplay:{
+
+delay:4000
+
+},
+
+speed:1200
+
+});
+
+
+</script>
+
+<script>
+
+
+function toggleSearch(){
+
+
+const search = document.getElementById("searchBox");
+
+
+search.classList.toggle("hidden");
+
+search.classList.toggle("flex");
+
+
+}
+
+
+
+document.addEventListener("click",function(e){
+
+
+const search=document.getElementById("searchBox");
+
+
+const button=e.target.closest("button");
+
+
+if(!search.contains(e.target) && !button){
+
+search.classList.add("hidden");
+
+search.classList.remove("flex");
+
+}
+
+
+});
+
+
+</script>
+
+</body>
+
+</html>
